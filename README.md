@@ -88,3 +88,4 @@ Feel free to fork this repo and submit pull requests!
 ISC
 
 Ali's first time in Github.
+Search Functionality DONE.
